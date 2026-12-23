@@ -31,12 +31,6 @@ Je construis des applications qui règlent des besoins concrets : gérer un stoc
 - Envoi d’e-mails par SMTP
 - Déploiement sur VPS avec Docker et Nginx, optimisation SEO
 
-## Activité
-
-Mes contributions GitHub en 3D, mises à jour chaque jour.
-
-<p align="center"><img src="profile-3d-contrib/profile-night-green.svg" alt="Contributions GitHub en 3D" width="100%"></p>
-
 ## Projets
 
 | Projet | Ce qu’il fait | Outils |
